@@ -1,4 +1,4 @@
-# Atheja - User-curated Web Search Engine Backend
+# Atheja - Web Search Engine Backend
 
 Atheja is a scalable, modular backend framework designed for building web search engines. This Wiki serves as a comprehensive guide to its API endpoints, custom PHP functions, and development resources.
 
@@ -11,10 +11,21 @@ Atheja provides a robust foundation for search engine backends, featuring:
 
 ## API Endpoints
 
-### Search Engine Endpoints
-- [**`/find`**]()  
+### Search Engine Endpoint
+- **`/api/find`**  
   **Method:** `GET`  
   **Description:** Perform a search query  
   **Example:**  
   ```http
-  GET /find?q=web+search+engine&type=general
+  GET /api/find?q=Lantern&type=general
+  ```
+
+### Admin Endpoints
+- **`/api/`**  
+  **Method:** `GET`  
+  **Description:** Check system health and metrics
+
+## Other Resources
+- [Setup Guide](https://github.com/pisekpiskovec/atheja/wiki/Setup)
+- [Contribution Guidelines](https://github.com/pisekpiskovec/atheja/wiki/Contributing)
+- [Roadmap](https://github.com/pisekpiskovec/atheja/projects)
